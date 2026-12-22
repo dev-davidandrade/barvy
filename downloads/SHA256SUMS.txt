@@ -1,0 +1,2 @@
+e291de8f4bfb2d837849aaca26340d934e0aaf59564105362fd0739c94c5c207  Barvy-0.8.16-Portable.zip
+b0c37b2a462360eac0362983fbe4cfee4c5272ba790a5bcce3d642dad3151dc6  Barvy-0.8.16-Setup.exe
