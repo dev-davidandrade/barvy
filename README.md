@@ -1,8 +1,22 @@
+<div align="center">
+
 # Barvy
 
-Personalize a barra de tarefas do Windows 11 x64 com três temas, imagens locais e ajustes independentes por monitor. Os ícones e o relógio continuam sob o controle do Windows.
+![Windows 11](https://img.shields.io/badge/Windows_11-x64-2875ce) ![Versão](https://img.shields.io/badge/versão-1.0.0-765bea) ![Gratuito](https://img.shields.io/badge/gratuito-GPLv3-218960)
 
-**Aurora** · Padrão na primeira abertura
+Personalize a barra de tarefas com uma paisagem panorâmica ou crie seu próprio tema a partir de fotos.
+
+**[Baixar o instalador](https://github.com/dev-davidandrade/barvy/releases/download/v1.0.0/Barvy-1.0.0-Setup.exe)** · [ZIP portátil](https://github.com/dev-davidandrade/barvy/releases/download/v1.0.0/Barvy-1.0.0-Portable.zip) · [Verificar SHA-256](https://github.com/dev-davidandrade/barvy/releases/download/v1.0.0/SHA256SUMS.txt)
+
+[Manual](MANUAL.md) · [Guia do Estúdio](GUIA.md) · [Histórico](CHANGELOG.md) · [Relatar problema](https://github.com/dev-davidandrade/barvy/issues) · [Código-fonte](https://github.com/dev-davidandrade/barvy-source/tree/v1.0.0)
+
+</div>
+
+## Escolha uma arte para cada monitor
+
+Abra **Temas**, selecione a tela e clique em **Aplicar** na miniatura. O Windows continua desenhando os ícones e o relógio.
+
+**Aurora** · Tema inicial
 
 ![Aurora](imagens/Aurora.png)
 
@@ -14,24 +28,16 @@ Personalize a barra de tarefas do Windows 11 x64 com três temas, imagens locais
 
 ![Kyoto](imagens/Kyoto.png)
 
-## Prévia 0.8.18
+![Central do Barvy](imagens/Central.png)
 
-[Baixar instalador](https://github.com/dev-davidandrade/barvy/raw/main/downloads/Barvy-0.8.18-Setup.exe) · [Baixar versão portátil](https://github.com/dev-davidandrade/barvy/raw/main/downloads/Barvy-0.8.18-Portable.zip) · [Verificar SHA-256](downloads/SHA256SUMS.txt) · [Baixar código desta versão](https://github.com/dev-davidandrade/barvy-source/archive/407fb038dd424157ef8a4d565392b22d61c77118.zip)
+## Crie sua própria faixa
 
-Esta versão adia o carregamento da central quando o Barvy inicia minimizado. Se você usava um tema retirado, o Barvy passa a usar Aurora e mantém seus ajustes por monitor. As imagens importadas continuam vinculadas aos arquivos originais.
+Combine fotos em camadas, ajuste recortes e suavize as emendas com degradês. Guarde o projeto para editar depois ou exporte apenas a arte final para compartilhar.
 
-Os executáveis de teste ainda não têm assinatura digital. Para usar a versão portátil, extraia a pasta inteira antes de abrir Barvy.exe.
+![Estúdio com duas camadas](imagens/Estudio.png)
 
-**Transparência integrada** — O Barvy inclui o componente ExplorerTAP x64 do [TranslucentTB 2026.4](https://github.com/TranslucentTB/TranslucentTB/releases/tag/2026.4). Feche o aplicativo TranslucentTB se ele estiver aberto. Você pode usar o Barvy sozinho.
+## Antes de instalar
 
-O componente atua no Explorer do Windows 11. A compatibilidade pode variar conforme a versão do sistema. O botão Restaurar devolve o fundo original. O componente pode permanecer carregado até o encerramento do Explorer.
+Windows 11 x64 com .NET Framework 4.8. Feche o TranslucentTB se estiver aberto. A transparência integrada é experimental e depende da versão do Explorer. Os binários não têm assinatura digital e o Windows pode exibir um aviso.
 
-ExplorerTAP.dll sem modificações, © colaboradores do TranslucentTB, [GPLv3](LICENSE.txt). [Código-fonte correspondente](https://github.com/TranslucentTB/TranslucentTB/archive/refs/tags/2026.4.zip) · [Instruções de compilação](https://github.com/TranslucentTB/TranslucentTB/tree/2026.4).
-
-Selecione o monitor e clique em Aplicar na miniatura do tema. Para encerrar o Barvy, use o menu da bandeja do Windows.
-
-## Desenvolvimento
-
-[Código-fonte e compilação](https://github.com/dev-davidandrade/barvy-source) · [Relatar um problema](https://github.com/dev-davidandrade/barvy/issues)
-
-© 2026 David Daniel. [GNU GPL versão 3](LICENSE.txt) (GPL-3.0-only). A fonte Poppins mantém a [SIL OFL 1.1](https://github.com/dev-davidandrade/barvy-source/blob/407fb038dd424157ef8a4d565392b22d61c77118/Fonts/OFL.txt).
+© 2026 David Daniel · [GPLv3](LICENSE.txt). [Fontes do Barvy e instruções de compilação](https://github.com/dev-davidandrade/barvy-source/tree/v1.0.0). Inclui [ExplorerTAP do TranslucentTB 2026.4](https://github.com/TranslucentTB/TranslucentTB/tree/2026.4) sob GPLv3 e [Poppins](https://github.com/dev-davidandrade/barvy-source/blob/v1.0.0/Fonts/OFL.txt) sob SIL OFL 1.1.
